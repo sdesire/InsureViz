@@ -1,24 +1,15 @@
 # InsureViz — Insurance Claims \& Risk Analytics
 
-!\[Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)
-!\[pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas\&logoColor=white)
-!\[scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?logo=scikitlearn\&logoColor=white)
-!\[SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite\&logoColor=white)
-!\[Excel](https://img.shields.io/badge/Dashboard-Excel%20%2F%20Power%20BI-217346?logo=microsoftexcel\&logoColor=white)
+## Dashboard Preview
 
+![Loss Ratio by Product Line](outputs/fig1_loss_ratio.png)
+![Monthly Claims Volume](outputs/fig2_monthly_volume.png)
+![Claim Causes](outputs/fig3_claim_causes.png)
 A full end-to-end data analytics project simulating the work of an **Insurance Data Consultant** — from raw data generation through SQL analysis, Python feature engineering, machine learning fraud detection, and an interactive Excel dashboard.
 
 \---
 
-## \## **Dashboard Preview**
-
-
-
-!\[Executive Summary](outputs/fig1\_loss\_ratio.png)
-
-!\[Monthly Trends](outputs/fig2\_monthly\_volume.png)
-
-# Project Overview
+## Project Overview
 
 InsureViz analyzes **14,382 synthetic insurance claims** across four product lines (Auto, Home, Health, Life) to surface actionable business insights:
 
